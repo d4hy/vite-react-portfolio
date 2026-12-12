@@ -1,8 +1,10 @@
 import { CalendarDays, GraduationCap, MapPin } from "lucide-react";
 
 const trainingHighlights = [
-  "Implemented JavaScript frontend workflows for recipe CRUD, login/logout, and admin-only ingredient management, integrating with a Java REST API.",
-  "Completed full-stack training in Java, Javalin/JDBC, SQL, Spring Boot, JavaScript, TypeScript, and Angular through 108 coding activities and 14 technical evaluations.",
+  "Advanced from four months of pre-employment training to a nine-week paid program in November 2026, focused on full-stack development, software testing, and automation.",
+  "Completed 108 coding activities and 14 technical evaluations covering Java, object-oriented programming, SQL, RESTful web services, Spring Boot, and Angular.",
+  "Built applications with authentication, CRUD operations, input validation, relational database persistence, and REST API integration.",
+  "Built Java banking applications backed by PostgreSQL on AWS RDS and set up the React and TypeScript frontend for a five-person banking capstone.",
 ];
 
 export const TrainingSection = () => (
@@ -24,13 +26,13 @@ export const TrainingSection = () => (
             <div>
               <h3 className="text-xl font-semibold">Java Full-Stack Developer Trainee</h3>
               <p className="text-foreground mt-1">Revature</p>
-              <p className="text-sm text-foreground/70 mt-1">Pre-Employment Program (Technical Training)</p>
+              <p className="text-sm text-foreground/70 mt-1">Pre-Employment and Paid Training</p>
             </div>
           </div>
           <div className="flex flex-col gap-2 text-sm text-foreground/70 md:shrink-0">
             <span className="inline-flex items-center gap-2 md:justify-end">
               <CalendarDays size={16} aria-hidden="true" />
-              Jul. 2026 - Oct. 2026
+              Jul. 2026 – Jan. 2027 (expected)
             </span>
             <span className="inline-flex items-center gap-2 md:justify-end">
               <MapPin size={16} aria-hidden="true" />

@@ -11,7 +11,7 @@ export const AboutSection = () => {
             I am a software developer with experience building React applications, integrating REST APIs, and leading frontend development for an AI-powered Chrome extension. At Hawl Technologies, I built interfaces for AI Memory Box, contributed to refactoring a legacy codebase, and coordinated a rotating team of 3-4 developers.
           </p>
           <p>
-            Through projects and technical training, I have built Java and Spring Boot REST APIs with relational database persistence. My projects include a React workout tracker connected to Express and MySQL, a layered Spring social message API, and a Java Swing trivia maze with SQLite, serialization, and JUnit tests.
+            During paid full-stack training at Revature, I built a Spring Boot banking API backed by PostgreSQL on AWS RDS and helped verify it with Postman and Newman. I also set up the React and TypeScript frontend for a five-person banking capstone.
           </p>
           <p>
             I enjoy translating complex product ideas into approachable user experiences, collaborating with teammates, and understanding the fundamentals behind the tools I use. Outside of software, I like building and soldering custom keyboards.

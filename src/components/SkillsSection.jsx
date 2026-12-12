@@ -10,22 +10,22 @@ const skillGroups = [
   {
     title: "Frontend",
     icon: LayoutTemplate,
-    skills: ["React", "Angular", "Next.js", "Tailwind CSS", "Vite", "Chrome Extensions (Manifest V3)", "Responsive Web Design", "AJAX"],
+    skills: ["React", "Angular", "Next.js", "React Router", "Tailwind CSS", "shadcn/ui", "Vite", "Chrome Extensions (Manifest V3)", "Responsive Web Design", "AJAX"],
   },
   {
     title: "Backend",
     icon: ServerCog,
-    skills: ["Spring Boot", "Spring Web", "Spring Data JPA", "Javalin", "JDBC", "Node.js", "Express.js", "REST APIs", "Hibernate/JPA", "CRUD Operations"],
+    skills: ["Spring Boot", "Spring MVC", "Spring Data JPA", "Javalin", "JDBC", "Node.js", "Express.js", "REST APIs", "Hibernate/JPA", "CRUD Operations"],
   },
   {
-    title: "Databases",
+    title: "Databases & Cloud",
     icon: Database,
-    skills: ["MySQL", "SQLite", "MongoDB", "Relational Database Design"],
+    skills: ["PostgreSQL", "MySQL", "SQLite", "MongoDB", "H2", "AWS RDS", "Relational Database Design"],
   },
   {
     title: "Testing & Developer Tools",
     icon: FlaskConical,
-    skills: ["JUnit", "Mockito", "Git", "GitHub", "Maven", "Figma", "IntelliJ", "VS Code", "Linux", "Eclipse", "Codex"],
+    skills: ["JUnit", "Mockito", "MockMvc", "Postman", "Newman", "JaCoCo", "Git", "GitHub", "Maven", "Figma", "IntelliJ", "VS Code", "Linux", "Eclipse", "Codex"],
   },
   {
     title: "Concepts",

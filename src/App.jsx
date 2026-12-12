@@ -10,6 +10,7 @@ import { MythicRealms } from "./components/MyhticRealms";
 import { HawlTechsMemoryBox } from "./components/HawlTechsMemoryBox";
 import { ArchiveLMS } from "./components/ArchiveLMS";
 import { SpringSocialMediaBlog } from "./components/SpringSocialMediaBlog";
+import { SpringBootBankingApi } from "./components/SpringBootBankingApi";
 function App() {
   return (
     <ThemeProvider>
@@ -26,6 +27,7 @@ function App() {
             <Route path="4" element={<HawlTechsMemoryBox />} />
             <Route path="5" element={<ArchiveLMS />} />
             <Route path="6" element={<SpringSocialMediaBlog />} />
+            <Route path="7" element={<SpringBootBankingApi />} />
           </Route>
         </Routes>
       </BrowserRouter>

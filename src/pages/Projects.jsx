@@ -1,5 +1,6 @@
 import { StarBackground } from "../components/StarBackground";
-import { Github, ExternalLink } from "lucide-react";
+import { Github, ExternalLink, Landmark } from "lucide-react";
+import { ProjectCover } from "../components/ProjectCover";
 import { Navbar } from "../components/Navbar";
 import { Footer } from "../components/Footer";
 import { useLayoutEffect, useRef } from "react";
@@ -7,6 +8,14 @@ import { Outlet, Link, useLocation } from "react-router-dom";
 
 // Project list used to populate the cards dynamically
 export const projectsList = [
+  {
+    id: 7,
+    featured: true,
+    title: "Spring Boot Banking API",
+    description: "A Revature team project that migrated a Java banking API from JDBC to Spring Data JPA, added role-based registration, and tested the integrated API against PostgreSQL on AWS RDS.",
+    coverIcon: Landmark,
+    tags: ["Java", "Spring Boot", "Spring Data JPA", "PostgreSQL", "AWS RDS"],
+  },
   {
     id: 4,
     title: "AI Memory Box Chrome Extension",
@@ -28,7 +37,6 @@ export const projectsList = [
   },
   {
     id: 6,
-    featured: true,
     title: "Spring Social Media Blog API",
     description: "A Java REST API for accounts and social messages, using controller, service, and repository layers, Spring dependency injection, validation, and JPA persistence.",
     image: "/images/spring-social-api.svg",
@@ -117,13 +125,7 @@ export const Projects = () => {
                 className="absolute inset-0 z-10 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background"
               />
 
-              <div className="h-48 overflow-hidden rounded-t-lg">
-                <img
-                  src={project.image}
-                  alt={project.title}
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                />
-              </div>
+              <ProjectCover project={project} />
 
               <div className="p-6 pb-12">
                 <div className="flex flex-wrap gap-2 mb-4">

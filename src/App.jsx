@@ -11,6 +11,7 @@ import { HawlTechsMemoryBox } from "./components/HawlTechsMemoryBox";
 import { ArchiveLMS } from "./components/ArchiveLMS";
 import { SpringSocialMediaBlog } from "./components/SpringSocialMediaBlog";
 import { SpringBootBankingApi } from "./components/SpringBootBankingApi";
+import { SpringJobApplicationTracker } from "./components/SpringJobApplicationTracker";
 function App() {
   return (
     <ThemeProvider>
@@ -28,6 +29,7 @@ function App() {
             <Route path="5" element={<ArchiveLMS />} />
             <Route path="6" element={<SpringSocialMediaBlog />} />
             <Route path="7" element={<SpringBootBankingApi />} />
+            <Route path="8" element={<SpringJobApplicationTracker />} />
           </Route>
         </Routes>
       </BrowserRouter>

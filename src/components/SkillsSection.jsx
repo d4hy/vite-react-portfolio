@@ -15,7 +15,7 @@ const skillGroups = [
   {
     title: "Backend",
     icon: ServerCog,
-    skills: ["Spring Boot", "Spring MVC", "Spring Data JPA", "Javalin", "JDBC", "Node.js", "Express.js", "REST APIs", "Hibernate/JPA", "CRUD Operations"],
+    skills: ["Spring Boot", "Spring MVC", "Spring Data JPA", "Spring Security", "JWT", "Javalin", "JDBC", "Node.js", "Express.js", "REST APIs", "Hibernate/JPA", "CRUD Operations"],
   },
   {
     title: "Databases & Cloud",
@@ -25,7 +25,7 @@ const skillGroups = [
   {
     title: "Testing & Developer Tools",
     icon: FlaskConical,
-    skills: ["JUnit", "Mockito", "MockMvc", "Postman", "Newman", "JaCoCo", "Git", "GitHub", "Maven", "Figma", "IntelliJ", "VS Code", "Linux", "Eclipse", "Codex"],
+    skills: ["JUnit", "Mockito", "MockMvc", "Postman", "Newman", "JaCoCo", "Git", "GitHub", "Maven", "Docker Compose", "Figma", "IntelliJ", "VS Code", "Linux", "Eclipse", "Codex"],
   },
   {
     title: "Concepts",

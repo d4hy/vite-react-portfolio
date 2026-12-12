@@ -1,3 +1,4 @@
+import { Github } from "lucide-react";
 import { projectsList } from "../pages/Projects";
 
 const highlights = [
@@ -42,6 +43,9 @@ export const SpringBootBankingApi = () => {
           </div>
         ))}
       </div>
+      <a href={project.githubUrl} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 text-primary underline underline-offset-4">
+        <Github size={18} aria-hidden="true" /> Spring Boot Source Code
+      </a>
     </article>
   );
 };

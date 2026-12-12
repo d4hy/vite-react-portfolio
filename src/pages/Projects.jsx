@@ -1,6 +1,5 @@
 import { StarBackground } from "../components/StarBackground";
-import { Github, ExternalLink, Landmark } from "lucide-react";
-import { ProjectCover } from "../components/ProjectCover";
+import { BriefcaseBusiness, Github, ExternalLink, Landmark } from "lucide-react";
 import { Navbar } from "../components/Navbar";
 import { Footer } from "../components/Footer";
 import { useLayoutEffect, useRef } from "react";
@@ -9,12 +8,21 @@ import { Outlet, Link, useLocation } from "react-router-dom";
 // Project list used to populate the cards dynamically
 export const projectsList = [
   {
-    id: 7,
+    id: 8,
     featured: true,
+    title: "Spring Job Application Tracker",
+    description: "A full-stack Kanban tracker for job applications, with a React and TypeScript frontend, Spring Boot REST API, JWT authentication, and persistent storage.",
+    coverIcon: BriefcaseBusiness,
+    tags: ["React", "TypeScript", "Spring Boot", "Spring Security", "H2", "Docker"],
+    githubUrl: "https://github.com/d4hy/spring-job-application-tracker-public",
+  },
+  {
+    id: 7,
     title: "Spring Boot Banking API",
     description: "A Revature team project that migrated a Java banking API from JDBC to Spring Data JPA, added role-based registration, and tested the integrated API against PostgreSQL on AWS RDS.",
     coverIcon: Landmark,
     tags: ["Java", "Spring Boot", "Spring Data JPA", "PostgreSQL", "AWS RDS"],
+    githubUrl: "https://github.com/d4hy/project_1/tree/David",
   },
   {
     id: 4,
@@ -112,7 +120,7 @@ export const Projects = () => {
       {/* Main Content*/}
       <main className="container mx-auto max-w-5xl my-24">
         <h2 className="text-3xl md:text-4xl font-bold mb-4 text-center ">
-          Featured <span className="text-primary"> Projects </span>
+          All <span className="text-primary">Projects</span>
         </h2>
         <p className="mb-4">Click on a project to learn more about it.</p>
 
@@ -125,7 +133,19 @@ export const Projects = () => {
                 className="absolute inset-0 z-10 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background"
               />
 
-              <ProjectCover project={project} />
+              <div className="h-48 overflow-hidden rounded-t-lg">
+                {project.coverIcon ? (
+                  <div className="grid h-full place-items-center bg-primary/10 text-primary">
+                    <project.coverIcon size={64} strokeWidth={1.25} aria-hidden="true" />
+                  </div>
+                ) : (
+                  <img
+                    src={project.image}
+                    alt={project.title}
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  />
+                )}
+              </div>
 
               <div className="p-6 pb-12">
                 <div className="flex flex-wrap gap-2 mb-4">

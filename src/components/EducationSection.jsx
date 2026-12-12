@@ -1,18 +1,15 @@
 import { CalendarDays, GraduationCap, MapPin } from "lucide-react";
+import { TrainingSection } from "./TrainingSection";
 
 export const EducationSection = () => {
   return (
-    <section id="education" className="py-24 px-4 relative bg-secondary/30">
+    <section id="education" className="py-24 px-4 relative bg-secondary/30 scroll-mt-16">
       <div className="container mx-auto max-w-5xl">
-        <h2 className="text-3xl md:text-4xl font-bold mb-4 text-center">
-          My <span className="text-primary">Education</span>
+        <h2 className="text-3xl md:text-4xl font-bold mb-10 text-center">
+          Education <span className="text-primary">&amp; Training</span>
         </h2>
 
-        <p className="text-center text-foreground/80 mb-12 max-w-2xl mx-auto">
-          The academic foundation behind my work in software engineering and full-stack development.
-        </p>
-
-        <article className="max-w-4xl mx-auto bg-card border border-border rounded-lg p-6 md:p-8 shadow-xs text-left">
+        <article className="bg-card border border-border rounded-lg p-6 md:p-8 shadow-xs text-left">
           <div className="flex flex-col gap-5 md:flex-row md:items-start md:justify-between">
             <div className="flex items-start gap-4">
               <div className="p-3 rounded-full bg-primary/10 text-primary shrink-0">
@@ -39,6 +36,7 @@ export const EducationSection = () => {
             </div>
           </div>
         </article>
+        <TrainingSection />
       </div>
     </section>
   );

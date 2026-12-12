@@ -1,10 +1,8 @@
 import { ArrowRight, ExternalLink, Github } from "lucide-react";
 import { Link } from "react-router-dom";
 import {projectsList} from"../pages/Projects";
-import { ProjectCover } from "./ProjectCover";
 
 export const ProjectsSection = () => {
-  // Feature the three projects on the resume; the full project page keeps every project.
   const topProjects = projectsList.filter((project) => project.featured);
 
 /*
@@ -57,7 +55,19 @@ Icons:
                 className="absolute inset-0 z-10 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background"
               />
 
-              <ProjectCover project={project} />
+              <div className="h-48 overflow-hidden rounded-t-lg">
+                {project.coverIcon ? (
+                  <div className="grid h-full place-items-center bg-primary/10 text-primary">
+                    <project.coverIcon size={64} strokeWidth={1.25} aria-hidden="true" />
+                  </div>
+                ) : (
+                  <img
+                    src={project.image}
+                    alt={project.title}
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  />
+                )}
+              </div>
 
               <div className="p-6 pb-12" >
                 <div className="flex flex-wrap gap-2 mb-4">
